@@ -1,0 +1,10 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit",
+    "source.sortMembers": "explicit"
+  },
+  "java.compile.nullAnalysis.mode": "disabled",
+  "deno.enable": false,
+  "deno.enablePaths": ["./supabase/functions"]
+}
